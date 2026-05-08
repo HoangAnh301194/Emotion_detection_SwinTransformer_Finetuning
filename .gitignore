@@ -1,0 +1,210 @@
+# ============================================
+# EmotionDetect_Transformer - RAF-DB Project
+# ============================================
+
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ============ Virtual Environments ============
+venv/
+env/
+ENV/
+.venv/
+virtualenv/
+
+# ============ IDE ============
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.code-workspace
+
+# ============ Dataset (Large Files) ============
+# RAF-DB dataset images
+dataset/RAF-DB_dataset/DATASET/train/
+dataset/RAF-DB_dataset/DATASET/test/
+
+# Keep only CSV files and structure
+!dataset/RAF-DB_dataset/csv/*.csv
+!dataset/RAF-DB_dataset/csv/processed/
+
+# Compressed files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Large data formats
+*.beton
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# ============ Models (Large Files) ============
+# Trained model weights
+models/*.pth
+models/checkpoints/*.pth
+
+# Export formats
+*.onnx
+*.pt
+*.safetensors
+
+
+# ============ Logs & Outputs ============
+# Training logs
+logs/
+*.log
+runs/
+
+# TensorBoard
+tensorboard/
+logs/tensorboard/
+
+# Output files
+outputs/predictions/*.csv
+outputs/predictions/*.json
+outputs/visualizations/*.png
+outputs/visualizations/*.jpg
+
+# Keep output directory structure
+!outputs/.gitkeep
+!outputs/predictions/.gitkeep
+!outputs/visualizations/.gitkeep
+
+# ============ Generated Files ============
+# Screenshots from webcam demo
+screenshot_*.png
+screenshot_*.jpg
+
+# Confusion matrices
+confusion_matrix.png
+confusion_matrix_*.png
+
+# Plots and figures
+*.svg
+plot_*.png
+figure_*.png
+
+# ============ Jupyter ============
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+jupyter_notebook_config.py
+
+# ============ OS ============
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+
+# Windows
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============ Temporary Files ============
+*.tmp
+*.temp
+*.bak
+*.cache
+*.swp
+*.swo
+
+# ============ Security & Secrets ============
+.env
+.env.local
+.env.production
+*.pem
+*.key
+secrets/
+credentials/
+.secrets/
+
+# API keys
+api_keys.txt
+config/api_keys.py
+
+# ============ Testing ============
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ============ Colab ============
+
+!colab/README.md
+
+# ============ Documentation Build ============
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# ============ Distribution ============
+*.spec
+*.manifest
+
+# ============ Miscellaneous ============
+# Editor backups
+*.orig
+
+# System files
+.fuse_hidden*
+
+# Debug files
+debug_*.txt
+debug_*.png
+
+# Profiling
+*.prof
+*.lprof
+
+# ============================================
+# IMPORTANT: What should be committed
+# ============================================
+# ✓ Source code (*.py)
+# ✓ Configuration files (settings.py)
+# ✓ CSV annotation files (*.csv in dataset/RAF-DB_dataset/csv/)
+# ✓ Requirements (requirements.txt)
+# ✓ Documentation (README.md, docs/)
+# ✓ .gitignore, .gitattributes
+# ✗ Dataset images (too large)
+# ✗ Model weights (too large)
+# ✗ Training logs
+# ✗ Generated outputs
